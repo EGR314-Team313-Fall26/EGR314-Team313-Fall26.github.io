@@ -85,3 +85,4 @@ Reason: High output is ideal for locomotion.
 | XINGLIGHT 2835 white LED | <img src="xl-2835.jpg" width="100"> | Very cheap | Rated only 60 mA, so it would run at its limit in our circuit | [DigiKey](https://www.digikey.com/en/products/detail/xinglight/XL-2835UWC-02/25673184) |
 
 **Choice:** DURIS E 2835. Three in series from the 12V supply with one 51 Ω resistor gives even lighting at well under the LED's rating.
+
