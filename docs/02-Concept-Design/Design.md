@@ -22,3 +22,7 @@ Our primary audience is construction and maintenance companies that work in stal
 ## Presentation
 
 [presentation(no audio)](../presentation.pdf)
+
+## Final Concecpt
+
+When selecting our design concept, our team considered the limited time frame available to complete the project. We decided to pursue a simple design that fulfilled both Sundt's requirements and the requirements of our project course. From our initial design concepts, we chose to incorporate only a camera and a distance sensor for inspecting the conduit. We also determined that a motor-driven platform with wheels would be the simplest and most practical method of movement. Our final design remained very similar to our initial design choice, with minor adjustments to simplify implementation and accommodate the project timeline.
