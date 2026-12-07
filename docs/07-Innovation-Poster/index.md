@@ -1,5 +1,5 @@
 # Innovation Poster
 
-[View Full Innovation Poster (PDF)](../images/posterPDF.pdf)
+[View Full Poster (PDF)](../images/posterPDF.pdf)
 
-<embed src="../images/posterPDF.pdf" type="application/pdf" width="100%" height="800px">
+![Innovation Poster](../images/poster.png)
