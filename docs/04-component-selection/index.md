@@ -60,9 +60,9 @@ Reason: High output is ideal for locomotion.
 
 | Component | Image | Advantages | Disadvantages | Link |
 |---|---|---|---|---|
-| **OV2640 2MP camera, 24-pin FPC (selected)** | <img src="ov2640.jpg" width="100"> | Best-supported camera in Espressif's esp32-camera library; outputs JPEG directly, which saves ESP32 memory; very cheap; wide-angle lens options | Only 2MP; needs separate 2.8V and 1.2V supplies; fragile ribbon cable | [Example listing](INSERT-LINK) |
-| OV5640 5MP camera, 24-pin FPC | <img src="ov5640.jpg" width="100"> | Higher resolution and autofocus versions available; also supported by esp32-camera | Costs more; higher current; larger frames strain the ESP32's memory | [Example listing](INSERT-LINK) |
-| OV7670 0.3MP camera | <img src="ov7670.jpg" width="100"> | Very cheap; common in tutorials | Very low resolution; no JPEG output; uses a pin header instead of a ribbon, so it's bulky | [Example listing](INSERT-LINK) |
+| **OV2640 2MP camera, 24-pin FPC (selected)** | ![OV2640](../images/cam1.jpg) | Best-supported camera in Espressif's esp32-camera library; outputs JPEG directly, which saves ESP32 memory; very cheap; wide-angle lens options | Only 2MP; needs separate 2.8V and 1.2V supplies; fragile ribbon cable | [Example listing](INSERT-LINK) |
+| OV5640 5MP camera, 24-pin FPC | ![OV5640](../images/cam2.jpg) | Higher resolution and autofocus versions available; also supported by esp32-camera | Costs more; higher current; larger frames strain the ESP32's memory | [Example listing](INSERT-LINK) |
+| OV7670 0.3MP camera | ![OV7670](../images/cam3.jpg) | Very cheap; common in tutorials | Very low resolution; no JPEG output; uses a pin header instead of a ribbon, so it's bulky | [Example listing](INSERT-LINK) |
 
 **Choice:** OV2640. It has the best ESP32 support, outputs compressed JPEG to save memory, and gives enough resolution to spot cracks and joints in a 6-inch pipe.
 
@@ -70,9 +70,9 @@ Reason: High output is ideal for locomotion.
 
 | Component | Image | Advantages | Disadvantages | Link |
 |---|---|---|---|---|
-| **XC6206 series LDO, SOT-23 (selected)** | <img src="xc6206.jpg" width="100"> | Same part in 2.8V and 1.2V versions; tiny; very low quiescent current; used in common ESP32-CAM designs | Only 200 mA max output; max input of 6V | [2.8V](https://www.digikey.com/en/products/detail/umw/XC6206P282MR/17635224), [1.2V](https://www.digikey.com/en/products/detail/torex-semiconductor-ltd/XC6206P122MR-G/10161703) |
-| AP2112K series LDO, SOT-23-5 | <img src="ap2112.jpg" width="100"> | 600 mA output; has an enable pin | Needs an extra pin and part for enable; more than the camera needs | [DigiKey search](https://www.digikey.com/en/products/result?keywords=AP2112K-1.2) |
-| Buck converter module | <img src="buck.jpg" width="100"> | Very efficient | Switching noise can show up in the video; more parts; larger | — |
+| **XC6206 series LDO, SOT-23 (selected)** | ![XC6206](../images/creg1.jpg) | Same part in 2.8V and 1.2V versions; tiny; very low quiescent current; used in common ESP32-CAM designs | Only 200 mA max output; max input of 6V | [2.8V](https://www.digikey.com/en/products/detail/umw/XC6206P282MR/17635224), [1.2V](https://www.digikey.com/en/products/detail/torex-semiconductor-ltd/XC6206P122MR-G/10161703) |
+| AP2112K series LDO, SOT-23-5 | ![AP2112](../images/creg2.jpg) | 600 mA output; has an enable pin | Needs an extra pin and part for enable; more than the camera needs | [DigiKey search](https://www.digikey.com/en/products/result?keywords=AP2112K-1.2) |
+| Buck converter module | ![Buck Converter](../images/creg3.jpg) | Very efficient | Switching noise can show up in the video; more parts; larger | — |
 
 **Choice:** XC6206. The camera only draws about 100 mA, so a small, simple, quiet linear regulator is the best fit, and using the same part family for both voltages keeps the design simple.
 
@@ -80,9 +80,9 @@ Reason: High output is ideal for locomotion.
 
 | Component | Image | Advantages | Disadvantages | Link |
 |---|---|---|---|---|
-| **ams OSRAM DURIS E 2835 white LED (selected)** | <img src="duris-e-2835.jpg" width="100"> | Rated 150 mA, so it runs cool at our ~60 mA; wide 120° beam lights the whole pipe; small SMD package | Brightness changes slightly as the battery drains | [DigiKey](https://www.digikey.com/en/products/detail/ams-osram-usa-inc/GW-JTLPS1-CM-JNKN-XX51-1-150-R33/13680870) |
-| Cree J Series 2835 white LED | <img src="cree-2835.jpg" width="100"> | Reputable brand; similar performance | Costs a bit more | [DigiKey](https://www.digikey.com/en/products/detail/cree-led/JB2835BWT-G-U22GA0000-N0000001/14554783) |
-| XINGLIGHT 2835 white LED | <img src="xl-2835.jpg" width="100"> | Very cheap | Rated only 60 mA, so it would run at its limit in our circuit | [DigiKey](https://www.digikey.com/en/products/detail/xinglight/XL-2835UWC-02/25673184) |
+| **ams OSRAM DURIS E 2835 white LED (selected)** | ![OSRAM DURIS E 2835](../images/cled1.jpg) | Rated 150 mA, so it runs cool at our ~60 mA; wide 120° beam lights the whole pipe; small SMD package | Brightness changes slightly as the battery drains | [DigiKey](https://www.digikey.com/en/products/detail/ams-osram-usa-inc/GW-JTLPS1-CM-JNKN-XX51-1-150-R33/13680870) |
+| Cree J Series 2835 white LED | ![Cree 2835](../images/cled2.jpg) | Reputable brand; similar performance | Costs a bit more | [DigiKey](https://www.digikey.com/en/products/detail/cree-led/JB2835BWT-G-U22GA0000-N0000001/14554783) |
+| XINGLIGHT 2835 white LED | ![XINGLIGHT 2835](../images/cled3.jpg) | Very cheap | Rated only 60 mA, so it would run at its limit in our circuit | [DigiKey](https://www.digikey.com/en/products/detail/xinglight/XL-2835UWC-02/25673184) |
 
 **Choice:** DURIS E 2835. Three in series from the 12V supply with one 51 Ω resistor gives even lighting at well under the LED's rating.
 
