@@ -17,10 +17,7 @@ Professor Suo<br>
 </center>
 
 ## Team Introduction
-> This will be updated as part of the preparation for the External Review.<br>
->    * This needs to be updated to reflect a team introduction.<br>
->    * Content should also help an unfamiliar reader navigate to areas of interest.
-
+Our team worked to develop a solution to a problem presented by Sundt Construction involving the inspection of conduits after installation. These conduits need to be inspected for collapses, failed welds, obstructions, and other possible defects. Our proposed solution was to design an autonomous device capable of traveling through an inputted desired length of conduit while using a small camera and distance sensor to detect potential issues. The device uses a motor connected to wheels controlled by an ESP32 microcontroller. Data from the camera can be stored on an SD card or transmit it over Wi-Fi when a connection is available. The goal of our project was to provide a simple and effective method of inspecting conduits that cannot be accessed after installation.
 
 ## Team Members Datasheet links
 
