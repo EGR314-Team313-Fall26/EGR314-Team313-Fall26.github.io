@@ -50,7 +50,7 @@ Reason: High output is ideal for locomotion.
 
 | Component | Image | Advantages | Disadvantages | Link |
 |-----------|-------|------------|---------------|------|
-|           |       |            |               |      |
+|           |  ![Distance Sensor 1](../images/dsens1.jpg)     |            |               |      |
 |           |       |            |               |      |
 |           |       |            |               |      |
 
