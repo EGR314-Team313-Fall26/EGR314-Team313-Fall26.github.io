@@ -1230,28 +1230,38 @@ Reason: High output is ideal for locomotion.</p>
 </thead>
 <tbody>
 <tr>
-<td></td>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/dsens1.jpg" data-desc-position="bottom"><img alt="Distance Sensor 1" src="../images/dsens1.jpg"></a></td>
-<td></td>
-<td></td>
-<td></td>
+<td>VL53L1CXV0FY/1 (laser time-of-flight)</td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="Screenshot%202026-12-07%20210707.png" data-desc-position="bottom"><img alt="VL53L1CX" src="Screenshot%202026-12-07%20210707.png"></a></td>
+<td>4 m range. Direct 3.3 V I²C.</td>
+<td>Hard to solder. Pricier.</td>
+<td><a href="https://www.digikey.com/en/products/detail/stmicroelectronics/VL53L1CXV0FY-1/8276742">Link</a> Price: $5.77</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>VCNL4040M3OE (infrared proximity)</td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="Screenshot%202026-12-07%20210721.png" data-desc-position="bottom"><img alt="VCNL4040" src="Screenshot%202026-12-07%20210721.png"></a></td>
+<td>Very cheap. Easy to solder.</td>
+<td>Only 200 mm range.</td>
+<td><a href="https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/VCNL4040M3OE-H3/5171344">Link</a> Price: $1.93</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>TDK CH201 (ultrasonic time-of-flight)</td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="Screenshot%202026-12-07%20210854.png" data-desc-position="bottom"><img alt="CH201" src="Screenshot%202026-12-07%20210854.png"></a></td>
+<td>5 m range. Works in darkness.</td>
+<td>Needs 1.8 V. Echoes in pipes.</td>
+<td><a href="https://www.digikey.com/en/products/detail/tdk-invensense/DK-CH201/10445773">Link</a> Price: $206 (DK-CH201 dev kit, qty 1)</td>
 </tr>
 </tbody>
 </table>
+<p><strong>Selection:</strong> VL53L1CXV0FY/1</p>
+<p><strong>Reason:</strong></p>
+<ul>
+<li>4 m range covers the pipe.</li>
+<li>Direct 3.3 V I²C to the ESP32-S3.</li>
+<li>Narrow laser beam, clean readings.</li>
+<li>IR chip only reaches 200 mm.</li>
+<li>Ultrasonic needs 1.8 V and echoes in pipes.</li>
+</ul>
+<p><strong>Conclusion:</strong> Best range and fit for our board, despite the hard-to-solder package.</p>
 <h2 id="camera-and-lighting-subsystem-4">Camera and Lighting (Subsystem 4)</h2>
 <h3 id="camera">Camera</h3>
 <table>
