@@ -1,12 +1,8 @@
 # Schematic Design: Camera and Lighting Board
 
 
-## Schematic and PCB Design PDFs
-
-### Tyler Dean - Main Processing Board
-
 ## Tyler Dean - Main Processing Board
-
+Subsystem 1 of the pipe inspection robot. This board has the Esp32 and connections to other boards. Power regulation is also handled here with 12V coming in from a wall adapter then being regulated to 3.3V to power the ESP and distribute to teammates.
 ### Schematic
 
 ![Main Board Schematic](../images/Tyler_schematic.png)
