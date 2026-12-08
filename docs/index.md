@@ -7,7 +7,7 @@ tags:
 <center>
 <font size="8">Team Trenchless<br>
 <font size="5">Team 313<br>
-**Submission: September, 16, 2026**<br>
+**Submission: December, 7, 2026**<br>
 Fall - 2026<br>
 <font size="4">Arizona State University<br>
 **EGR 314**<br>
