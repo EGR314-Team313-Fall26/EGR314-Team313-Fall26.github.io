@@ -8,20 +8,22 @@ title: Project Reflection
 
 1. **Expect things to fail, and plan for it.** Our first prototype did not work as we intended. Many of the problems could have been avoided with better planning. A prototype should be built knowing that some boards, parts or connections will fail.
 
-2. **Keep backup boards.** Other teams kept spare boards, so when something went wrong during testing they could keep going. We learned that keeping 2 to 3 boards ready is worth the extra cost and time. If a board is damaged or fails while testing, a second working board lets you continue without re-soldering or waiting for a new order. A board that already works should be left alone and kept as a backup.
+2. **Design the board so it can be tested.** We added test points for power but not for our signals, so we could not properly debug some of our components. Test points on every important signal save a lot of time.
 
-3. **Design the board so it can be tested.** We added test points for power but not for our signals, so we could not properly debug some of our components. Test points on every important signal save a lot of time.
+3. **Choose parts that can be hand soldered.** Our ribbon cable had extremely small pads that were hard to solder and hard to test. Larger surface-mount parts, headers and jumper wires are easier to build and fix.
 
-4. **Choose parts that can be hand soldered.** Our ribbon cable had extremely small pads that were hard to solder and hard to test. Larger surface-mount parts, headers and jumper wires are easier to build and fix.
+4. **Understand the whole system, not only your own subsystem.** All the subsystems have to work together as one device. Knowing your teammates' pins, voltages and communication methods avoids problems when everything is connected.
 
-5. **Understand the whole system, not only your own subsystem.** All the subsystems have to work together as one device. Knowing your teammates' pins, voltages and communication methods avoids problems when everything is connected.
+5. **Structure the code and document each device.** One giant loop made our code hard to manage. Using timers, interrupts and error messages, and gathering the documentation for each device early, would have given us better working code.
 
-6. **Structure the code and document each device.** One giant loop made our code hard to manage. Using timers, interrupts and error messages, and gathering the documentation for each device early, would have given us better working code.
+6. **Test mechanical parts early.** Our removable lid was too tight and the axle shaft could not support the wheels properly. Printing and test-fitting parts early would have caught both problems sooner.
 
-7. **Test mechanical parts early.** Our removable lid was too tight and the axle shaft could not support the wheels properly. Printing and test-fitting parts early would have caught both problems sooner.
+7. **Communicate often.** Regular meetings and clear agreement on how the subsystems connect would have prevented many of our integration problems.
+8. **Select the correct microcontroller version.** We needed an ESP32-S3 with additional memory (PSRAM) to support camera operation and image processing. Understanding the different memory configurations before purchasing a microcontroller is important for meeting the requirements of the project.
 
-8. **Communicate often.** Regular meetings and clear agreement on how the subsystems connect would have prevented many of our integration problems.
+9. **Verify firmware compatibility early.** We encountered difficulties finding ESP32-S3 firmware that supported both our external memory configuration and camera functionality. Verifying firmware and library compatibility early in the project would have saved time during programming and troubleshooting.
 
+10. **Understand the requirements of serial communication protocols.** We learned that proper hardware and software configurations are necessary for communication between components. For example, incorrect resistor configurations on our I2C communication lines prevented the ESP32-S3 from communicating with sensors even when the code was configured correctly. Understanding signal requirements, pin assignments, and communication protocols would have helped prevent these issues.
 ## Recommendations
 
 Recommendations for Future Students:
@@ -31,7 +33,7 @@ Recommendations for Future Students:
 3. Schedule regular group meetings outside of class to discuss progress, address problems, and coordinate design decisions.
 4. Take the time to understand your teammates' subsystems as well as your own, since all subsystems must eventually work together as one complete system.
 5. Have your teammates review your schematic and PCB design before ordering boards, paying particular attention to pin assignments, component footprints, and connections between subsystems.
-6. Keep 2 to 3 working copies of your boards ready. If something breaks while testing, you can switch to a second working board right away, with no need to re-solder or reorder, because the design is already known to work.
+
 
 ## Version 2.0
 
