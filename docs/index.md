@@ -23,7 +23,7 @@ Our team worked to develop a solution to a problem presented by Sundt Constructi
 
 | **Team Member**        |**Ind Datasheet Links** |
 | ---------------------- | -----------------------|
-| Tyler Dean                | [GitHub](ty-357.github.io) |
+| Tyler Dean | [GitHub](https://ty-357.github.io/) |
 | Kenna Anthony-Wise                | link |
 | Ayush Rathi                | link |
 | Jon San Vicente                | link |
