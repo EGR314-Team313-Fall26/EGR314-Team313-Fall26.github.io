@@ -21,6 +21,11 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
+         <loc>https://embedded-systems-design.github.io/template_report/03-Team-Block-Diagram/Team-Diagram/</loc>
+         <lastmod>2026-12-08</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
          <loc>https://embedded-systems-design.github.io/template_report/04-Schematic-Design/camera-board/</loc>
          <lastmod>2026-12-08</lastmod>
          <changefreq>daily</changefreq>
@@ -42,11 +47,6 @@
     </url>
     <url>
          <loc>https://embedded-systems-design.github.io/template_report/08-Resources/Resources/</loc>
-         <lastmod>2026-12-08</lastmod>
-         <changefreq>daily</changefreq>
-    </url>
-    <url>
-         <loc>https://embedded-systems-design.github.io/template_report/09-Team-Block-Diagram/Team-Diagram/</loc>
          <lastmod>2026-12-08</lastmod>
          <changefreq>daily</changefreq>
     </url>
