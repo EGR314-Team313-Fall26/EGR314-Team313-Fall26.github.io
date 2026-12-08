@@ -80,5 +80,29 @@ Subsystem 2 of the pipe inspection robot. This board holds the OV2640 camera, ma
 - [Download Gerber ZIP](../images/JonSanVincente.zip)
 
 ---
+## Ayush Rathi - Distance Sensor Board
+This small circuit board holds a laser distance sensor (the **VL53L1CX**). It measures how far away objects are, up to 4 meters. The robot uses it to see obstacles in front of it. The sensor sends its readings to the ESP32 microcontroller using two wires (I²C), and it runs on 3.3 V power from the main board.
+
+### Schematic
+
+![Distance sensor Schematic](..docs/04-Schematic-Design/EGR314 Schametic.pdf)
+
+### Front PCB
+
+![Distance sensor Front](..docs/04-Schematic-Design/Screenshot 2026-12-07 200830.png)
+
+### Back PCB
+
+![Distance sensor Back](..docs/04-Schematic-Design/Screenshot 2026-12-07 201511.png)
+
+### PDF Files 
+
+- [Schematic PDF](..docs/04-Schematic-Design/EGR314 Schametic.pdf)
+- [Front PCB PDF](..docs/04-Schematic-Design/Screenshot 2026-12-07 200830.png)
+- [Back PCB PDF](..docs/04-Schematic-Design/Screenshot 2026-12-07 201511.png)
+
+### Gerber Files
+
+- [Download Gerber ZIP](..docs/04-Schematic-Design/314 FILES PCB zip.zip)
 
 ---
