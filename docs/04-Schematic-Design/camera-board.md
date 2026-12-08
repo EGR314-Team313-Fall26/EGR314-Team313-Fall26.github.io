@@ -85,24 +85,26 @@ This small circuit board holds a laser distance sensor (the **VL53L1CX**). It me
 
 ### Schematic
 
-![Distance sensor Schematic](..docs/04-Schematic-Design/EGR314 Schametic.pdf)
+<iframe src="../EGR314%20Schametic.pdf" width="100%" height="600px" style="border:none;"></iframe>
+
+[Open Schematic PDF in a new tab](EGR314%20Schametic.pdf)
 
 ### Front PCB
 
-![Distance sensor Front](..docs/04-Schematic-Design/Screenshot 2026-12-07 200830.png)
+![Distance sensor Front](Screenshot%202026-12-07%20200830.png)
 
 ### Back PCB
 
-![Distance sensor Back](..docs/04-Schematic-Design/Screenshot 2026-12-07 201511.png)
+![Distance sensor Back](Screenshot%202026-12-07%20201511.png)
 
-### PDF Files 
+### PDF Files
 
-- [Schematic PDF](..docs/04-Schematic-Design/EGR314 Schametic.pdf)
-- [Front PCB PDF](..docs/04-Schematic-Design/Screenshot 2026-12-07 200830.png)
-- [Back PCB PDF](..docs/04-Schematic-Design/Screenshot 2026-12-07 201511.png)
+- [Schematic PDF](EGR314%20Schametic.pdf)
+- [Front PCB image](Screenshot%202026-12-07%20200830.png)
+- [Back PCB image](Screenshot%202026-12-07%20201511.png)
 
 ### Gerber Files
 
-- [Download Gerber ZIP](..docs/04-Schematic-Design/314 FILES PCB zip.zip)
+- [Download Gerber ZIP](314%20FILES%20PCB%20zip.zip)
 
 ---
