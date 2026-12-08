@@ -46,13 +46,25 @@ Reason: Able to use 12V without requiring extra thermal considerations.
 Selection:11696
 Reason: High output is ideal for locomotion.
 
-## Distance Sensor 
+## Distance Sensor
 
 | Component | Image | Advantages | Disadvantages | Link |
-|-----------|-------|------------|---------------|------|
-|           |  ![Distance Sensor 1](../images/dsens1.jpg)     |            |               |      |
-|           |       |            |               |      |
-|           |       |            |               |      |
+|---|---|---|---|---|
+| VL53L1CXV0FY/1 (laser time-of-flight) | ![VL53L1CX](Screenshot%202026-12-07%20210707.png) | 4 m range. Direct 3.3 V I²C. | Hard to solder. Pricier. | [Link](https://www.digikey.com/en/products/detail/stmicroelectronics/VL53L1CXV0FY-1/8276742) Price: $5.77 |
+| VCNL4040M3OE (infrared proximity) | ![VCNL4040](Screenshot%202026-12-07%20210721.png) | Very cheap. Easy to solder. | Only 200 mm range. | [Link](https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/VCNL4040M3OE-H3/5171344) Price: $1.93 |
+| TDK CH201 (ultrasonic time-of-flight) | ![CH201](Screenshot%202026-12-07%20210854.png) | 5 m range. Works in darkness. | Needs 1.8 V. Echoes in pipes. | [Link](https://www.digikey.com/en/products/detail/tdk-invensense/DK-CH201/10445773) Price: $206 (DK-CH201 dev kit, qty 1) |
+
+**Selection:** VL53L1CXV0FY/1
+
+**Reason:**
+
+- 4 m range covers the pipe.
+- Direct 3.3 V I²C to the ESP32-S3.
+- Narrow laser beam, clean readings.
+- IR chip only reaches 200 mm.
+- Ultrasonic needs 1.8 V and echoes in pipes.
+
+**Conclusion:** Best range and fit for our board, despite the hard-to-solder package.
 
 ## Camera and Lighting (Subsystem 4)
 
