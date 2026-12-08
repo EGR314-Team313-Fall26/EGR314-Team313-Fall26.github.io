@@ -6,8 +6,19 @@ theme:
   name: material
   custom_dir: custom_theme/
   palette:
-    primary: deep purple
-    accent: amber
+    - scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    - scheme: slate
+      primary: deep purple
+      accent: orange
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
   font:
     text: Roboto
   logo: static/logo-314.svg
