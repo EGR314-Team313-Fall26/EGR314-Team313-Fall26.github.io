@@ -55,6 +55,12 @@ Subsystem 2 of the pipe inspection robot. This board holds the OV2640 camera, ma
 
 ## Jon San Vincente - Motor Driver Board
 
+## Jon San Vincente - Motor Driver Board
+
+### Schematic
+
+![Motor Driver Schematic](../images/Jon_schematic.png)
+
 ### Front PCB
 
 ![Motor Driver Front](../images/Jon_PCB_front.png)
@@ -65,11 +71,14 @@ Subsystem 2 of the pipe inspection robot. This board holds the OV2640 camera, ma
 
 ### PDF Files
 
+- [Schematic PDF](../images/Jon_schematic.pdf)
 - [Front PCB PDF](../images/Jon_PCB_front.pdf)
 - [Back PCB PDF](../images/Jon_PCB_back.pdf)
 
 ### Gerber Files
 
 - [Download Gerber ZIP](../images/JonSanVincente.zip)
+
+---
 
 ---
