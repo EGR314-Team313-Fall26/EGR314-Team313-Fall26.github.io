@@ -27,3 +27,7 @@ Our team worked to develop a solution to a problem presented by Sundt Constructi
 | Kenna Anthony-Wise                | link |
 | Ayush Rathi                | link |
 | Jon San Vicente                | link |
+
+### AI Usage Disclaimer
+
+Artificial intelligence (AI) tools, including OpenAI's ChatGPT and Anthropic's Claude, were used throughout this project to assist with code development, troubleshooting, organizing ideas, and refining project documentation. The team was responsible for engineering decisions, hardware design, assembly, and testing. AI was used as a supplementary resource to support the engineering design process and enhance our understanding of technical concepts.
