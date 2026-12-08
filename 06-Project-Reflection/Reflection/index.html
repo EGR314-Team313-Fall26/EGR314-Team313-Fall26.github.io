@@ -1127,9 +1127,6 @@
 <p><strong>Expect things to fail, and plan for it.</strong> Our first prototype did not work as we intended. Many of the problems could have been avoided with better planning. A prototype should be built knowing that some boards, parts or connections will fail.</p>
 </li>
 <li>
-<p><strong>Keep backup boards.</strong> Other teams kept spare boards, so when something went wrong during testing they could keep going. We learned that keeping 2 to 3 boards ready is worth the extra cost and time. If a board is damaged or fails while testing, a second working board lets you continue without re-soldering or waiting for a new order. A board that already works should be left alone and kept as a backup.</p>
-</li>
-<li>
 <p><strong>Design the board so it can be tested.</strong> We added test points for power but not for our signals, so we could not properly debug some of our components. Test points on every important signal save a lot of time.</p>
 </li>
 <li>
@@ -1147,6 +1144,15 @@
 <li>
 <p><strong>Communicate often.</strong> Regular meetings and clear agreement on how the subsystems connect would have prevented many of our integration problems.</p>
 </li>
+<li>
+<p><strong>Select the correct microcontroller version.</strong> We needed an ESP32-S3 with additional memory (PSRAM) to support camera operation and image processing. Understanding the different memory configurations before purchasing a microcontroller is important for meeting the requirements of the project.</p>
+</li>
+<li>
+<p><strong>Verify firmware compatibility early.</strong> We encountered difficulties finding ESP32-S3 firmware that supported both our external memory configuration and camera functionality. Verifying firmware and library compatibility early in the project would have saved time during programming and troubleshooting.</p>
+</li>
+<li>
+<p><strong>Understand the requirements of serial communication protocols.</strong> We learned that proper hardware and software configurations are necessary for communication between components. For example, incorrect resistor configurations on our I2C communication lines prevented the ESP32-S3 from communicating with sensors even when the code was configured correctly. Understanding signal requirements, pin assignments, and communication protocols would have helped prevent these issues.</p>
+</li>
 </ol>
 <h2 id="recommendations">Recommendations</h2>
 <p>Recommendations for Future Students:</p>
@@ -1156,7 +1162,6 @@
 <li>Schedule regular group meetings outside of class to discuss progress, address problems, and coordinate design decisions.</li>
 <li>Take the time to understand your teammates' subsystems as well as your own, since all subsystems must eventually work together as one complete system.</li>
 <li>Have your teammates review your schematic and PCB design before ordering boards, paying particular attention to pin assignments, component footprints, and connections between subsystems.</li>
-<li>Keep 2 to 3 working copies of your boards ready. If something breaks while testing, you can switch to a second working board right away, with no need to re-solder or reorder, because the design is already known to work.</li>
 </ol>
 <h2 id="version-20">Version 2.0</h2>
 <p>Our first prototype did not function as we intended. Unforeseen obstacles became challenges that could have been avoided with better planning. For Version 2.0, we came up with three main changes to create a better device.</p>
