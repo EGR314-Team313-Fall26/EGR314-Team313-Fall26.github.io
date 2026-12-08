@@ -1,8 +1,79 @@
 # Schematic Design: Camera and Lighting Board
 
-Subsystem 4 of the pipe inspection robot. This board holds the OV2640 camera, makes its 2.8V and 1.2V supplies, lights the pipe with three white LEDs, and passes the camera signals to the processing board through a 24-pin FPC cable.
 
-![Camera board schematic](camera-board.png)
+## Schematic and PCB Design PDFs
 
-- [Schematic PDF](camera-board.pdf)
-- [KiCad project ZIP](camera-board.zip)
+### Tyler Dean - Main Processing Board
+
+## Tyler Dean - Main Processing Board
+
+### Schematic
+
+![Main Board Schematic](../images/Tyler_schematic.png)
+
+### Front PCB
+
+![Main Board Front](../images/Tyler_PCB_front.png)
+
+### Back PCB
+
+![Main Board Back](../images/Tyler_PCB_back.png)
+
+### PDF Files
+
+- [Schematic PDF](../images/Tyler_schematic.pdf)
+- [Front PCB PDF](../images/Tyler_PCB_front.pdf)
+- [Back PCB PDF](../images/Tyler_PCB_back.pdf)
+
+### Gerber Files
+
+- [Download Gerber ZIP](../images/Tyler_Dean%281%29.zip)
+
+---
+
+## Okenna Anthony-Wise - Camera Board
+Subsystem 2 of the pipe inspection robot. This board holds the OV2640 camera, makes its 2.8V and 1.2V supplies, lights the pipe with three white LEDs, and passes the camera signals to the processing board through a 24-pin FPC cable.
+### Schematic
+
+![Camera Board Schematic](../images/Okenna_schematic.png)
+
+### Front PCB
+
+![Camera Board Front](../images/Okenna_PCB_front.png)
+
+### Back PCB
+
+![Camera Board Back](../images/Okenna_PCB_back.png)
+
+### PDF Files
+
+- [Schematic PDF](../images/Okenna_schematic.pdf)
+- [Front PCB PDF](../images/Okenna_PCB_front.pdf)
+- [Back PCB PDF](../images/Okenna_PCB_back.pdf)
+
+### Gerber Files
+
+- [Download Gerber ZIP](../images/Okenna_Anthony-Wise%281%29.zip)
+
+---
+
+## Jon San Vincente - Motor Driver Board
+
+### Front PCB
+
+![Motor Driver Front](../images/Jon_PCB_front.png)
+
+### Back PCB
+
+![Motor Driver Back](../images/Jon_PCB_back.png)
+
+### PDF Files
+
+- [Front PCB PDF](../images/Jon_PCB_front.pdf)
+- [Back PCB PDF](../images/Jon_PCB_back.pdf)
+
+### Gerber Files
+
+- [Download Gerber ZIP](../images/JonSanVincente.zip)
+
+---
